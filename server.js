@@ -15,7 +15,7 @@ const PORT = process.env.PORT || 8000;
 connectDB();
 
 // cors configuration
-const allowedOrigins = ["http://localhost:3000"];
+const allowedOrigins = [process.env.FRONTEND_ORIGIN];
 
 app.use(
   cors({
